@@ -39,4 +39,4 @@ During this lab, you will deploy Open Shift cluster on Azure and integrate Azure
 
 ### Workshop Architecture after deploying ARM Template
 Following illustrates the architecture in your Azure deployment after completion of exercise’s part of workshop.
-<img src="images/1workshop_arch.jpg"/>
+![workshop_arch](https://github.com/ShivaniThadiyan/openshift-container-platform/tree/master/images/1workshop_arch.jpg)
