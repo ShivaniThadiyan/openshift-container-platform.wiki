@@ -8,7 +8,9 @@ This lab will take you through Azure login and portal experience.
 -	Windows or a Mac machine with HTML5 supported browser such as Microsoft Edge, Internet Explorer, Chrome or Firefox
 -	You should have registered in the training portal https://azuretraining.spektrasystems.com and received the confirmation message with the credentials to login to the [Azure portal](http://portal.azure.com).
 -	Red Hat Customer Portal login credentials so that the Azure instances can be registered with Red Hat Subscription Manager properly, and you must have enough OpenShift Container Platform entitlements to cover the chosen configuration.
-<img src="images/2registration_notification.jpg"/>
+
+![Registration Notification](https://github.com/ShivaniThadiyan/openshift-container-platform/blob/master/images/2registration_notification.jpg)
+
 
 ### Time Estimate
 
