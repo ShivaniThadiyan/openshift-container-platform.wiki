@@ -1,4 +1,4 @@
-2. Lab 1: Introduction to Azure Portal	
+Lab 1: Introduction to Azure Portal	
    1. [Exercise 1: Log into your Azure Portal](https://github.com/ShivaniThadiyan/openshift-container-platform/wiki/Lab-1:-Introduction-to-Azure-Portal#exercise-1-log-into-your-azure-portal)
    2. [Exercise 2: Verify access to the Subscription](https://github.com/ShivaniThadiyan/openshift-container-platform/wiki/Lab-1:-Introduction-to-Azure-Portal#exercise-2-verify-access-to-the-subscription)
 ### Lab Overview
