@@ -20,36 +20,43 @@ This lab will take you through Azure login and portal experience.
 
 In this exercise, you will log into the Azure Portal using your Azure credentials.
 1.	**Launch** a browser and **Navigate** to https://portal.azure.com. Provide the credentials that you received via email. Click on **Sign In**.
-<img src="images/3azure_login.jpg"/>
+
+![Azure Login](https://github.com/ShivaniThadiyan/openshift-container-platform/blob/master/images/3azure_login.jpg)
 
 ```
 Note : At the first login, you may have to change the password, if asked for.
 ```
 
 2.	**Enter** a new **password**. Then select **Update password and sign in**.
-<img src="images/4update_password.jpg"/>
+
+![Azure Login](https://github.com/ShivaniThadiyan/openshift-container-platform/blob/master/images/4update_password.jpg)
 
 3.	Now, you will be directed to the Azure Dashboard
-<img src="images/5azure_dashboard.jpg"/>
+
+![Azure Dashboard](https://github.com/ShivaniThadiyan/openshift-container-platform/blob/master/images/5azure_dashboard.jpg)
 
 ### Exercise 2: Verify access to the Subscription
 In this exercise, you will verify the type of role you are assigned in this Subscription.
 
 1.	**Launch** a browser and **Navigate** to https://portal.azure.com. **Login** with the Microsoft Azure credentials you received via email.
-<img src="images/6azure_dashboard.jpg"/>
+
+![Azure Dashboard](https://github.com/ShivaniThadiyan/openshift-container-platform/blob/master/images/6azure_dashboard.jpg)
 
 2. **Click** on **Microsoft Azure**  at the top left corner of the screen, to view the Dashboard.
-<img src="images/7microsoftazure.jpg"/>
+
+![Microsoft Azure](https://github.com/ShivaniThadiyan/openshift-container-platform/blob/master/images/7microsoftazure.jpg)
 
 3.	To toggle **show/hide** the Portal menu options with icon, **Click** on the **Show Menu** button. 
-<img src="images/8azure_menu.jpg"/>
+
+![Azure Menu](https://github.com/ShivaniThadiyan/openshift-container-platform/blob/master/images/8azure_menu.jpg)
 
 4.	**Click** on the **Resource groups** button in the **Menu navigation** bar to view the **Resource groups** blade.
-<img src="images/9resourcegroup.jpg"/>
+
+"![Resource Group](https://github.com/ShivaniThadiyan/openshift-container-platform/blob/master/images/9resourcegroup.jpg)
 
 5.	You will see a Resource Group which you have access to, **click** on it.
 
-<img src="images/10select_rg.jpg"/>
+![Select RG](https://github.com/ShivaniThadiyan/openshift-container-platform/blob/master/images/10select_rg.jpg)
 
 ```
 Note:
@@ -57,8 +64,9 @@ The Resource Group shown here is for demo purpose only. Actual name of the Resou
 ```
 
 6.	From the Resource Group blade that come up, **Select** the Access Control ( IAM ) which is on the left side of the blade.
-<img src="images/11access_control.jpg"/>
+
+![Access Control](https://github.com/ShivaniThadiyan/openshift-container-platform/blob/master/images/11access_control.jpg)
 
 7.	In the new blade that come up, you can see the **role** that is assigned to you.
-<img src="images/12role.jpg"/>
 
+![Role](https://github.com/ShivaniThadiyan/openshift-container-platform/blob/master/https://github.com/ShivaniThadiyan/openshift-container-platform/blob/master/images/12role.jpg)
