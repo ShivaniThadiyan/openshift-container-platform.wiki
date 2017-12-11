@@ -3,9 +3,9 @@ Welcome to the Openshift Container Platform
 ## Contents
 <!-- TOC -->
 
-1. [Workshop Architecture and Objective](#workshop-architecture-and-objective)
-   1. [Labs Objective](#labs-objective)	
-   2. [Workshop Architecture after deploying ARM Template](#workshop-architecture-after-deploying-arm-template)	
+1. [Workshop Architecture and Objective](https://github.com/ShivaniThadiyan/openshift-container-platform/wiki#workshop-architecture-and-objective)
+   1. [Labs Objective](https://github.com/ShivaniThadiyan/openshift-container-platform/wiki#labs-objective)	
+   2. [Workshop Architecture after deploying ARM Template](https://github.com/ShivaniThadiyan/openshift-container-platform/wiki#workshop-architecture-after-deploying-arm-template)	
 2. [Lab 1: Introduction to Azure Portal](#lab-1-introduction-to-azure-portal)	
    1. [Exercise 1: Log into your Azure Portal](#exercise-1-log-into-your-azure-portal)
    2. [Exercise 2: Verify access to the Subscription](#exercise-2-verify-access-to-the-subscription)	
